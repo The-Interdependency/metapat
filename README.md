@@ -1,5 +1,7 @@
 # METAPAT
 
+> This repo is being rebuilt from spec; the previous contents are in `archive/`.
+
 **Meta Energy Theory — Axioms, Postulates, Theorems, and Theories.**
 
 METAPAT is the canonical semantic authority for Meta Energy Theory. It compares structures and actions independently exposed across domains without allowing any one domain to own the root or transfer its vocabulary by resemblance alone.
