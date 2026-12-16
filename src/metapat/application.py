@@ -98,9 +98,9 @@ from typing import Any, Iterable, Mapping
 from .catalog import CATALOG_VERSION, MetapatSemanticCatalog, SemanticCatalogModule
 
 APPLICATION_SCHEMA_ID = "metapat.application-module"
-APPLICATION_SCHEMA_VERSION = "2.0.0"
+APPLICATION_SCHEMA_VERSION = "3.0.0"
 APPLICATION_BINDING_SCHEMA_ID = "metapat.application-catalog-binding"
-APPLICATION_BINDING_SCHEMA_VERSION = "1.0.0"
+APPLICATION_BINDING_SCHEMA_VERSION = "2.0.0"
 APPLICATION_CLAIM_STATUSES = frozenset({"CROSS-DOMAIN-HYPOTHESIS", "EMPIRICAL-FRONTIER"})
 
 

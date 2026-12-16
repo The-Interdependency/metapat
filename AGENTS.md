@@ -56,7 +56,7 @@ description: |
 #   content: - The actual UCNS adapter defaults to external-provenance. Only explicit canon-bound constitutive-simultaneous authorization may alter semantic meaning; downstream topology verification remains required.
 #
 # id: usage_rules
-#   content: - Consumers pinned to any prior canon/catalog, envelope wire, application-module wire, or UCNS adaptation-record wire must fail closed until explicitly migrated to v5 identities and the 2.0.0 envelope, application, and adaptation-record wires. Consumer repositories own their local epoch names.
+#   content: - Consumers pinned to any prior canon/catalog, envelope wire, application-module wire, or UCNS adaptation-record wire must fail closed until explicitly migrated to v5 identities and the 3.0.0 envelope, application, and adaptation-record wires. Consumer repositories own their local epoch names.
 #
 # id: usage_rules
 #   content: - Never turn semantic labels into EDCM metric values or transfer UCNS theorem status. Source modules own CONTRACTS; tests own CHECKS.

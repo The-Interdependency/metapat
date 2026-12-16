@@ -136,7 +136,7 @@ Consumer migration is fail-closed. A consumer bound to any earlier canon, identi
 
 The root spine is represented as `module_kind="canon-module"`. Current module vocabulary includes thing, boundary, state, simplex, tensor, relate, relation, emergence, scalar, vector, transformation, time, domain-qualification, registration, observer, question, postulate, theorem, and theory. `energy` is not a universal module kind in v5; a domain may use the term only under its own applicable evidence and licensing.
 
-The v5 envelope wire schema is `2.0.0`. It is deliberately incompatible with the prior `1.2.0` epoch, so old and current parsers fail closed across the boundary until a consumer explicitly rebinds the v5 canon and provenance identities.
+The v5 envelope wire schema is `3.0.0`. It is deliberately incompatible with the prior `2.0.0` epoch, so old and current parsers fail closed across the boundary until a consumer explicitly rebinds the v5 canon and provenance identities.
 
 The packaged `fixtures/root-spine-envelope-v5.json` must remain byte-identical to the live constructor.
 
@@ -176,7 +176,7 @@ The current catalog epoch is `metapat-semantic-catalog-v5`. The packaged `fixtur
 
 Application modules bind domain uses to exact catalog modules while preserving domain evidence boundaries. They do not promote application claims into root truth.
 
-The v5 application-module wire schema is `2.0.0`; the prior `1.0.0` parser epoch must reject it until a consumer explicitly migrates to the v5 application and catalog identities.
+The v5 application-module wire schema is `3.0.0`; the prior `2.0.0` parser epoch must reject it until a consumer explicitly migrates to the v5 application and catalog identities.
 
 The quantum-magnetism vertical slice is currently:
 
@@ -196,7 +196,7 @@ METAPAT defines no local UCNS algebra. `metapat.ucns` lazily imports the actual 
 
 The default semantic mapping is `external-provenance`: METAPAT semantics remain in the adaptation record while UCNS owns its representation and geometry.
 
-`UCNSAdaptationRecord` wire version `2.0.0` validates its embedded envelope schema `2.0.0` and exact v5 canon identity. The prior adaptation wire `1.0.0` and current wire reject one another; an outer record cannot be used to bypass explicit v5 migration.
+`UCNSAdaptationRecord` wire version `3.0.0` validates its embedded envelope schema `3.0.0` and exact v5 canon identity. The prior adaptation wire `2.0.0` and current wire reject one another; an outer record cannot be used to bypass explicit v5 migration.
 
 One explicit semantic exception remains available through canon-bound `UCNSForkAuthorization` for `constitutive-simultaneous` children. Authorization supplies semantic permission only; downstream UCNS topology still has to be verified independently.
 

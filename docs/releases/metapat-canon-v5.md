@@ -14,7 +14,7 @@ Postulates 4 and 5 describe observation through sequential transformative emerge
 
 1. Retain v4 records with their original provenance. Reload the v5 canon and review the statements for each referenced module before rebinding. A module name alone cannot identify its meaning across versions.
 2. Bind `metapat-canon-v5`, schema `5.0.0`, and `metapat-semantic-catalog-v5` with current digests. The catalog retains 40 modules. Theories 2, 5 and 9 now declare seven additional dependencies, bringing the total to 50.
-3. Use the v5 fixture names. Envelope, application and UCNS adaptation wire formats remain at 2.0.0. Canon and catalog identities change independently of wire layout. Regenerate dependent applications from reviewed sources.
+3. Use the v5 fixture names. Envelope, application and UCNS adaptation records move from 2.0.0 to 3.0.0. Standalone application bindings and semantic relations move from 1.0.0 to 2.0.0. These discriminators prevent prior readers from accepting changed semantics under familiar module names. Regenerate dependent applications from reviewed sources.
 4. Replace `vector_inferred_by_scalar` with `scalar_change_observed` when comparing two readings. Identification of an action requires separate evidence. The mutual-boundary and tensor helpers require distinct participants. They check declared inputs only.
 5. Review state mappings. A metric describes an aspect of the configuration of constitutive relations. A stored reading cannot stand in for all of those relations.
 

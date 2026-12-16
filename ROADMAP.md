@@ -57,14 +57,14 @@ Status: implemented and continuously required.
 
 ## Phase 1 — Semantic module envelope
 
-Status: implemented at schema `2.0.0` for the v5 wire epoch.
+Status: implemented at schema `3.0.0` for the v5 wire epoch.
 
 - `MetapatModuleEnvelope` is immutable and versioned.
 - Exact source references and statements survive serialization.
 - The root spine is a neutral `canon-module`; it is not classified as a simplex by constructor convenience.
 - Constraints, permitted interpretations, unresolved constraints, canon identity, and provenance digest remain distinct.
 - Unknown, missing, or incorrectly typed schema fields fail closed.
-- The prior `1.2.0` and current `2.0.0` parser epochs reject one another until a consumer explicitly migrates to the v5 identities.
+- The prior `2.0.0` and current `3.0.0` parser epochs reject one another until a consumer explicitly migrates to the v5 identities.
 - Canon or constraint rotation changes provenance identity.
 - No measured EDCM values are present.
 - The canonical root-spine fixture is packaged and checked against the live constructor.
@@ -90,14 +90,14 @@ Remaining:
 
 ## Phase 3 — Actual UCNS geometry adapter and Phi authority
 
-Status: adapter implemented for ordered statement-count geometry at adaptation-record wire `2.0.0`; semantic authorization implemented at policy `1.0.0`.
+Status: adapter implemented for ordered statement-count geometry at adaptation-record wire `3.0.0`; semantic authorization implemented at policy `1.0.0`.
 
 - Base METAPAT remains importable without UCNS.
 - Adapter calls without UCNS raise a clear dependency error.
 - Adaptation constructs actual `ucns.UCNSObject` instances.
 - Stable hash and UCNS serialization version are recorded.
 - Exact statements, references, constraints, permitted interpretations, and unresolved `hmmm` survive in a strict serializable record.
-- Adaptation-record wire `2.0.0` validates the embedded v5 envelope, provenance, and canon identities and rejects the prior outer wire `1.0.0`.
+- Adaptation-record wire `3.0.0` validates the embedded v5 envelope, provenance, and canon identities and rejects the prior outer wire `2.0.0`.
 - The adapter default remains `external-provenance`; METAPAT statements remain outside UCNS payloads and UCNS payloads remain unit.
 - METAPAT contains no local normalization, product, factorization, star/disk-flip, or theorem-status algebra.
 - `UCNSPhiPolicy` requires explicit authorization and permits only the `constitutive-simultaneous` relation.
@@ -128,7 +128,7 @@ Status: implemented as a standing gate.
 
 ## Phase 5 — Application-module vertical slices
 
-Status: three vertical slices implemented at application-module wire schema `2.0.0` and v5-bound application identities.
+Status: three vertical slices implemented at application-module wire schema `3.0.0` and v5-bound application identities.
 
 The quantum-magnetism application now:
 

@@ -20,7 +20,7 @@ A `MetapatApplicationModule` carries:
 - explicit false status-transfer and validation fields;
 - deterministic application digest.
 
-The current v5 application-module wire schema is `2.0.0`. It is incompatible with the earlier `1.0.0` parser epoch so parsing alone cannot become implicit migration.
+The current v5 application-module wire schema is `3.0.0`. It is incompatible with the earlier `2.0.0` parser epoch so parsing alone cannot become implicit migration.
 
 ## Catalog bindings
 

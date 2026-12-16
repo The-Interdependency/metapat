@@ -235,9 +235,9 @@ jobs:
           import metapat
           assert version("metapat") == metapat.__version__ == "0.9.0"
           assert metapat.CANON_IDENTITY_SCHEMA_VERSION == "5.0.0"
-          assert metapat.MODULE_ENVELOPE_SCHEMA_VERSION == "2.0.0"
-          assert metapat.APPLICATION_SCHEMA_VERSION == "2.0.0"
-          assert metapat.UCNS_ADAPTER_VERSION == "2.0.0"
+          assert metapat.MODULE_ENVELOPE_SCHEMA_VERSION == "3.0.0"
+          assert metapat.APPLICATION_SCHEMA_VERSION == "3.0.0"
+          assert metapat.UCNS_ADAPTER_VERSION == "3.0.0"
           assert metapat.canonical_canon_data()["identity_schema_version"] == "5.0.0"
           assert files("metapat").joinpath("py.typed").is_file()
           root_fixture = files("metapat").joinpath("fixtures/root-spine-envelope-v5.json")

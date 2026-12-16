@@ -95,8 +95,8 @@ missing, or incorrectly typed fields rather than coercing malformed values.
 #   class: safety
 #
 # id: metapat_envelope_epoch_migration_fail_closed
-#   given: a v5 envelope or an envelope declaring the prior v3 wire schema
-#   then: the v5 and v3 parser epochs cannot silently accept one another
+#   given: a v5 envelope or an envelope declaring the prior v4 wire schema
+#   then: the v5 and v4 parser epochs cannot silently accept one another
 #   class: safety
 # === END CONTRACTS ===
 
@@ -110,7 +110,7 @@ from typing import Any, Iterable, Mapping
 from .canon import CANON_VERSION, ROOT_SPINE, canon_digest
 
 MODULE_ENVELOPE_SCHEMA_ID = "metapat.module-envelope"
-MODULE_ENVELOPE_SCHEMA_VERSION = "2.0.0"
+MODULE_ENVELOPE_SCHEMA_VERSION = "3.0.0"
 MODULE_KINDS = frozenset(
     {
         "canon-module",
