@@ -95,8 +95,8 @@ missing, or incorrectly typed fields rather than coercing malformed values.
 #   class: safety
 #
 # id: metapat_envelope_epoch_migration_fail_closed
-#   given: a v4 envelope or an envelope declaring the prior v3 wire schema
-#   then: the v4 and v3 parser epochs cannot silently accept one another
+#   given: a v5 envelope or an envelope declaring the prior v4 wire schema
+#   then: the v5 and v4 parser epochs cannot silently accept one another
 #   class: safety
 # === END CONTRACTS ===
 
@@ -110,7 +110,7 @@ from typing import Any, Iterable, Mapping
 from .canon import CANON_VERSION, ROOT_SPINE, canon_digest
 
 MODULE_ENVELOPE_SCHEMA_ID = "metapat.module-envelope"
-MODULE_ENVELOPE_SCHEMA_VERSION = "2.0.0"
+MODULE_ENVELOPE_SCHEMA_VERSION = "3.0.0"
 MODULE_KINDS = frozenset(
     {
         "canon-module",
@@ -226,6 +226,8 @@ class MetapatModuleEnvelope:
             raise ValueError("canon_digest must be a string")
         if len(digest) != 64 or any(character not in "0123456789abcdef" for character in digest.lower()):
             raise ValueError("canon_digest must be a lowercase hexadecimal SHA-256 digest")
+        if (self.canon_version, digest) != (CANON_VERSION, canon_digest()):
+            raise ValueError("envelope requires the current canon version and digest")
         object.__setattr__(self, "canon_digest", digest.lower())
 
         expected = _digest_payload(self._provenance_fields())

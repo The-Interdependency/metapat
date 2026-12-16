@@ -1,26 +1,31 @@
 # LLM Instructions for metapat
 
 ## Project Overview
-METAPAT is the canonical semantic authority for Meta Energy Theory. Canon v4 preserves the structure/action root through time and makes domain qualification explicit: structural resemblance does not transfer a domain term, mechanism, evidence standard, or conservation law. Catalog v4 makes the current root, axiom, postulate, theorem, and theory surfaces addressable without transferring domain, measurement, theorem, or UCNS validity.
+METAPAT is the canonical semantic authority for Meta Energy Theory. Canon v5 describes thing, simplex and tensor as simultaneous roles, defines state through constitutive relations and makes domain qualification explicit: structural resemblance does not transfer a domain term, mechanism, evidence standard, or conservation law. Catalog v5 makes the current root, axiom, postulate, theorem, and theory surfaces addressable without transferring domain, measurement, theorem, or UCNS validity.
 
 ## Key Definitions (never infer or expand these)
 - **METAPAT** = Meta Energy Theory — Axioms, Postulates, Theorems, and Theories.
+- **being** = The action of self-referential creation.
+- **unity** = The common boundary of differentiated constituents.
+- **distinction** = Registration of a boundary.
+- **memory** = Persistent consequences of registration.
+- **perspective** = Historically constituted state.
 - **thing** = That which is.
-- **boundary** = The thing between things.
-- **state** = A metricable property of a thing.
+- **boundary** = A boundary simultaneously separates and connects its participants.
+- **state** = The configuration of a thing’s constitutive relations.
 - **simplex** = A thing with boundary and state.
-- **tensor** = Structure produced when simplexes relate.
+- **tensor** = A thing constituted through relations among simplexes.
 - **relate** = This to that.
-- **emerge** = Tensors emerge from simplexes.
+- **emerge** = The constitution of unity through relational multiplicity.
 - **scalar** = A state metric.
-- **vector** = Alters state; inferred by scalar measurement.
-- **transformation** = Resulting state change.
+- **vector** = An action that alters state.
+- **transformation** = The resulting reconfiguration of constitutive relations.
 - **time** = Sequential transformation.
 - **energy** = Domain-qualified; METAPAT does not call every state transformation energy.
-- **registration** = Capacity of a simplex to preserve, express, or transmit transformation.
+- **registration** = Preserving, expressing or transmitting transformation.
 - **observer** = A simplex performing registration; observer does not necessarily mean mind.
 - **question** = A bounded unresolved state or relation available to transformation.
-- **semantic_catalog_v4** = 40 ordered doctrine modules and 43 exact source-declared derived-from relations bound to metapat-canon-v4.
+- **semantic_catalog_v5** = 40 ordered doctrine modules and 50 exact source-declared derived-from relations bound to metapat-canon-v5.
 - **application_module** = A source-checked domain application bound to exact catalog identities, source statements, transfer limits, evidence requirements, and unresolved hmmm without becoming root, UCNS algebra, EDCM measurement, formal proof, or domain validation.
 
 ## Architecture Summary
@@ -30,19 +35,19 @@ METAPAT is the canonical semantic authority for Meta Energy Theory. Canon v4 pre
 - No implementation and no application domain owns the root.
 
 ## How to Use This Repo with LLMs / Agents
-- Preserve canon text exactly unless a canon change is separately authorized. Treat CANON_VERSION, CANON_FILE_BLOBS, identity schema 4.0.0, and canon_digest() as one complete identity boundary.
+- Preserve canon text exactly unless a canon change is separately authorized. Treat CANON_VERSION, CANON_FILE_BLOBS, identity schema 5.0.0, and canon_digest() as one complete identity boundary.
 
-- Do not restore v2 doctrine: Tensor is not primitive in v4; scalar is not state; energy-state is not a root primitive; time is sequential transformation.
+- Do not restore v2 doctrine: Tensor is not primitive in v5; scalar is not state; energy-state is not a root primitive; time is sequential transformation.
 
-- Use exact v4 catalog module IDs, MetapatModuleEnvelope, MetapatModuleRelation, ApplicationCatalogBinding, MetapatApplicationModule, and current packaged fixtures for semantic authority and provenance.
+- Use exact v5 catalog module IDs, MetapatModuleEnvelope, MetapatModuleRelation, ApplicationCatalogBinding, MetapatApplicationModule, and current packaged fixtures for semantic authority and provenance.
 
-- Catalog v4 remains exactly one root, twelve axioms, seven postulates, eight theorems, twelve theories, and forty-three source-declared relations unless a separately authorized rotation changes it.
+- Catalog v5 remains exactly one root, twelve axioms, seven postulates, eight theorems, twelve theories, and fifty source-declared relations unless a separately authorized rotation changes it.
 
 - Application modules bind exact catalog identities and preserve domains, transfer/non-transfer statements, evidence requirements, source references, and unresolved hmmm. Root impact and METAPAT, domain, measurement, theorem-transfer, and UCNS-topology validity claims remain false unless separately established by their owning evidence.
 
 - The actual UCNS adapter defaults to external-provenance. Only explicit canon-bound constitutive-simultaneous authorization may alter semantic meaning; downstream topology verification remains required.
 
-- Consumers pinned to any prior canon/catalog, envelope wire, application-module wire, or UCNS adaptation-record wire must fail closed until explicitly migrated to v4 identities and the 2.0.0 envelope, application, and adaptation-record wires. Consumer repositories own their local epoch names.
+- Consumers pinned to any prior canon/catalog, envelope wire, application-module wire, or UCNS adaptation-record wire must fail closed until explicitly migrated to v5 identities and the 3.0.0 envelope, application, and adaptation-record wires. Consumer repositories own their local epoch names.
 
 - Never turn semantic labels into EDCM metric values or transfer UCNS theorem status. Source modules own CONTRACTS; tests own CHECKS.
 

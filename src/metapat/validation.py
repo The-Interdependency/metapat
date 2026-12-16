@@ -6,7 +6,7 @@
 #   module_kind: service
 #   summary: executable internal reductions for current root, action, measurement, sequence, and domain-qualification contracts
 #   owner: The Interdependency
-#   public_surface: boundary_requires_multiplicity, simplex_closes, tensor_emerges, recursive_closure, vector_inferred_by_scalar, transformation_produces_time, domain_term_is_qualified
+#   public_surface: boundary_requires_multiplicity, simplex_closes, tensor_emerges, recursive_closure, scalar_change_observed, transformation_produces_time, domain_term_is_qualified
 #   internal_surface: none
 #   auth_boundary: none
 #   storage_boundary: none
@@ -42,9 +42,9 @@
 #   then: the encoded simplex closure condition is reused
 #   class: canon_contract
 #
-# id: vector_inference_from_scalar_change
+# id: scalar_change_evidence
 #   given: two present scalar observations
-#   then: encoded vector inference requires an observed scalar change and fails closed when either observation is missing
+#   then: report a measured difference only when both readings are present, without identifying an action
 #   class: canon_contract
 #
 # id: sequential_transformation_produces_time
@@ -60,7 +60,8 @@
 
 
 def boundary_requires_multiplicity(things: tuple[object, ...]) -> bool:
-    return len({id(thing) for thing in things}) >= 2
+    """Mutual boundary eligibility requires distinct participants."""
+    return len({id(thing) for thing in things if thing is not None}) >= 2
 
 
 def simplex_closes(thing: object, boundary: object, state: object) -> bool:
@@ -68,14 +69,15 @@ def simplex_closes(thing: object, boundary: object, state: object) -> bool:
 
 
 def tensor_emerges(simplexes: tuple[object, ...], related: bool) -> bool:
-    return len(simplexes) >= 2 and related is True
+    return boundary_requires_multiplicity(simplexes) and related is True
 
 
 def recursive_closure(tensor: object, boundary: object, state: object) -> bool:
     return simplex_closes(tensor, boundary, state)
 
 
-def vector_inferred_by_scalar(scalar_before: object, scalar_after: object) -> bool:
+def scalar_change_observed(scalar_before: object, scalar_after: object) -> bool:
+    """A difference in readings alone cannot identify the altering action."""
     return (
         scalar_before is not None
         and scalar_after is not None
@@ -105,5 +107,5 @@ __all__ = [
     "simplex_closes",
     "tensor_emerges",
     "transformation_produces_time",
-    "vector_inferred_by_scalar",
+    "scalar_change_observed",
 ]

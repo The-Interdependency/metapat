@@ -39,7 +39,7 @@ The bindings constrain downstream evidence; they do not execute EPAC joins.
 # id: metapat_epac_join_terms_semantics
 #   summary: emits one deterministic catalog-bound application record for EPAC typed join terms across S0 through S6
 #   exposes: metapat.epac_join_terms.epac_join_terms_application_module
-#   inputs: canonical semantic catalog v4
+#   inputs: canonical semantic catalog v5
 #   outputs: strict cross-domain application module and deterministic digest
 #   boundaries: auth:none, storage:serialization-only, network:none, user_data:public conceptual text only
 # === END CAPABILITIES ===
@@ -120,7 +120,7 @@ from .application import (
 )
 from .catalog import MetapatSemanticCatalog, canonical_semantic_catalog, semantic_module_by_id
 
-EPAC_JOIN_TERMS_APPLICATION_VERSION = "epac-join-terms-application-v4"
+EPAC_JOIN_TERMS_APPLICATION_VERSION = "epac-join-terms-application-v5"
 SOURCE_DOCUMENT = "docs/applications/epac-join-terms.md"
 
 EPAC_JOIN_TERMS_BINDING_SPECS = (
@@ -142,7 +142,7 @@ EPAC_JOIN_TERMS_BINDING_SPECS = (
     (
         "metapat.axiom.3.state",
         "origin-state",
-        "EPAC uses State for domain-qualified phase and capacity as metricable properties of a declared origin; stored property values are not scalar observations.",
+        "EPAC treats phase and capacity as aspects of the configuration of a declared origin. Scalar readings describe those aspects.",
     ),
     (
         "metapat.axiom.4.simplex",

@@ -63,13 +63,13 @@ from metapat.epac_join_terms import epac_join_terms_application_module
 from metapat.quantum_magnetism import quantum_magnetism_application_module
 
 QUANTUM_MAGNETISM_OUTPUT = Path(
-    "src/metapat/fixtures/quantum-magnetism-application-v4.json"
+    "src/metapat/fixtures/quantum-magnetism-application-v5.json"
 )
 ELECTROMAGNETIC_PIPE_OUTPUT = Path(
-    "src/metapat/fixtures/three-phase-electromagnetic-pipe-v4.json"
+    "src/metapat/fixtures/three-phase-electromagnetic-pipe-v5.json"
 )
 EPAC_JOIN_TERMS_OUTPUT = Path(
-    "src/metapat/fixtures/epac-join-terms-application-v4.json"
+    "src/metapat/fixtures/epac-join-terms-application-v5.json"
 )
 
 

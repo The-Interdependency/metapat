@@ -28,27 +28,23 @@ Derived from: Axioms 1-4; Theorems 1-2.
 
 ### Claim
 
-Thing, boundary, and state are sufficient to close simplex.
+Every thing has a common boundary and a relational state. Its differentiated constituents participate in the same unity.
 
 ### Working question
 
-```text
-What is the thing, what is between it and another thing, and what property is its state?
-```
+Which boundary constitutes the whole, and which boundaries differentiate its constituents?
 
 ## Theory 2: Relational Tensor Formation
 
-Derived from: Axioms 5-7; Theorem 3.
+Derived from: Axioms 2, 5, 6 and 7, and Theorem 3.
 
 ### Claim
 
-Simplexes relate; tensor is the structure that emerges from their relation.
+Coexistence constitutes a whole through a shared boundary. The constituents participate as simplexes in the tensor they constitute.
 
 ### Working question
 
-```text
-What simplexes relate, and what structure appears because they do?
-```
+How does the common boundary connect what the mutual boundaries distinguish?
 
 ## Theory 3: Recursive Closure
 
@@ -56,13 +52,11 @@ Derived from: Axiom 5; Postulate 3; Theorem 4.
 
 ### Claim
 
-A tensor is a thing and may close as simplex when it has boundary and state.
+The same thing participates as a simplex and is constituted as a tensor. Its relations in turn have relational states.
 
 ### Working question
 
-```text
-When does the produced structure participate as one thing?
-```
+What internal configuration must remain available when a whole participates at another scale?
 
 ## Theory 4: State Measurement
 
@@ -70,27 +64,23 @@ Derived from: Axioms 3, 8, and 9; Theorem 5.
 
 ### Claim
 
-State exists independently of its metric; scalar measures state, while vector is inferred from measured state change.
+A scalar can register only what its metric distinguishes. Equal readings can leave different configurations or actions unresolved.
 
 ### Working question
 
-```text
-What state is being measured, and what change does the measurement support inferring?
-```
+Which differences would this metric miss?
 
 ## Theory 5: Transformation
 
-Derived from: Axioms 8 and 10; Theorem 6.
+Derived from: Axioms 3, 8 and 10, and Theorem 6.
 
 ### Claim
 
-Vector alters state; the resulting state change is transformation.
+A transformation changes constitutive relations. The vector names the altering action and the transformation names its consequence.
 
 ### Working question
 
-```text
-What state changed, and what directed alteration produced the change?
-```
+Which relations changed, and which candidate actions remain consistent with that change?
 
 ## Theory 6: Time
 
@@ -98,13 +88,11 @@ Derived from: Axiom 11; Theorem 6.
 
 ### Claim
 
-Time is sequential transformation.
+Time is sequential transformation. A record can preserve the order of changes independently of when another observer reads it.
 
 ### Working question
 
-```text
-What transformations occur in sequence?
-```
+What establishes succession among the transformations?
 
 ## Theory 7: Domain Qualification
 
@@ -128,27 +116,27 @@ Derived from: Axioms 5-7; Theorems 3-4.
 
 ### Claim
 
-Tensors emerge from simplexes and may become simplexes in recursive construction.
+Emergence brings unity and multiplicity into the same account. A simplex participates as a whole while its internal relations constitute it as a tensor.
 
 ### Working question
 
-```text
-What new structure requires the relation of the contributing simplexes?
-```
+What does the whole contribute to the roles of the constituents that constitute it?
 
 ## Theory 9: Registration and Observer Roles
 
-Derived from: Postulates 4-5.
+Derived from: Axioms 3, 7 and 11, Postulates 4 and 5, and Theorems 4 and 6.
 
 ### Claim
 
-Registration preserves, expresses, or transmits transformation; observation does not create the structure registered.
+An observer is an emergence registering emergence. Retained consequences of registration become part of its state and can condition subsequent registration. This is the connection between memory and perspective.
 
 ### Working question
 
-```text
-What simplex registers what transformation?
-```
+With the presented boundary held fixed, which retained consequences change what the observer distinguishes?
+
+For observer state Sₙ and encounter Xₙ, write Rₙ = Register(Sₙ, Xₙ) and Sₙ₊₁ = T(Sₙ, Rₙ). The first expression describes how perspective conditions registration. The second describes how registration changes the state available to the next encounter. The index orders encounters. It does not measure duration.
+
+For example, a reader who retains the earlier identification of a speaker can resolve a later “I” differently from a reader entering at that sentence. If removing that earlier identification changes nothing, this example supplies no evidence that the retained identification mattered.
 
 ## Theory 10: Questions as Unresolved Structure
 

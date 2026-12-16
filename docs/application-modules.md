@@ -20,7 +20,7 @@ A `MetapatApplicationModule` carries:
 - explicit false status-transfer and validation fields;
 - deterministic application digest.
 
-The current v4 application-module wire schema is `2.0.0`. It is incompatible with the pre-v4 `1.0.0` parser epoch so parsing alone cannot become implicit migration.
+The current v5 application-module wire schema is `3.0.0`. It is incompatible with the earlier `2.0.0` parser epoch so parsing alone cannot become implicit migration.
 
 ## Catalog bindings
 
@@ -79,13 +79,13 @@ The source Markdown remains the human-readable application surface. The fixture 
 
 ```text
 application: metapat.application.quantum_magnetism
-version: quantum-magnetism-application-v4
+version: quantum-magnetism-application-v5
 status: CROSS-DOMAIN-HYPOTHESIS
 catalog bindings: 12
 root impact: none
 ```
 
-It preserves nuclear, atomic, crystalline, and magnetic-domain scale distinctions and keeps physics as the governing evidence domain. The current v4 bindings include root restraint, partial domains, tensor, relate, scalar/state measurement, boundary, state, transformation, and cross-domain reconstruction.
+It preserves nuclear, atomic, crystalline, and magnetic-domain scale distinctions and keeps physics as the governing evidence domain. The current v5 bindings include root restraint, partial domains, tensor, relate, scalar/state measurement, boundary, state, transformation, and cross-domain reconstruction.
 
 Unresolved “field-space” meaning remains `hmmm`.
 
@@ -106,14 +106,14 @@ print(application.application_digest)
 Packaged fixture:
 
 ```text
-metapat/fixtures/quantum-magnetism-application-v4.json
+metapat/fixtures/quantum-magnetism-application-v5.json
 ```
 
 ## EPAC join-terms semantic license
 
 ```text
 application: metapat.application.epac_join_terms
-version: epac-join-terms-application-v4
+version: epac-join-terms-application-v5
 status: CROSS-DOMAIN-HYPOTHESIS
 catalog bindings: 12
 root impact: none
@@ -130,7 +130,7 @@ docs/applications/epac-join-terms.md
 Packaged fixture:
 
 ```text
-metapat/fixtures/epac-join-terms-application-v4.json
+metapat/fixtures/epac-join-terms-application-v5.json
 ```
 
 ## Electromagnetic-pipe vertical slice
@@ -140,7 +140,7 @@ The engineering application is separately bound as `EMPIRICAL-FRONTIER`. Its exa
 Packaged fixture:
 
 ```text
-metapat/fixtures/three-phase-electromagnetic-pipe-v4.json
+metapat/fixtures/three-phase-electromagnetic-pipe-v5.json
 ```
 
 ## Regeneration

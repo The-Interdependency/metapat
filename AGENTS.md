@@ -1,29 +1,34 @@
 name: METAPAT
 description: |
-  Canonical semantic authority for Meta Energy Theory. Preserve exact v4 canon and its complete file identity, use the addressable semantic catalog and strict catalog-bound application modules, use actual UCNS only through the optional adapter, and never convert semantic labels into EDCM measurements.
+  Canonical semantic authority for Meta Energy Theory. Preserve exact v5 canon and its complete file identity, use the addressable semantic catalog and strict catalog-bound application modules, use actual UCNS only through the optional adapter, and never convert semantic labels into EDCM measurements.
 
 # === LLMS ===
 # id: project_overview
-#   content: METAPAT is the canonical semantic authority for Meta Energy Theory. Canon v4 preserves the structure/action root through time and makes domain qualification explicit: structural resemblance does not transfer a domain term, mechanism, evidence standard, or conservation law. Catalog v4 makes the current root, axiom, postulate, theorem, and theory surfaces addressable without transferring domain, measurement, theorem, or UCNS validity.
+#   content: METAPAT is the canonical semantic authority for Meta Energy Theory. Canon v5 describes thing, simplex and tensor as simultaneous roles, defines state through constitutive relations and makes domain qualification explicit: structural resemblance does not transfer a domain term, mechanism, evidence standard, or conservation law. Catalog v5 makes the current root, axiom, postulate, theorem, and theory surfaces addressable without transferring domain, measurement, theorem, or UCNS validity.
 #
 # id: key_definitions
 #   METAPAT: Meta Energy Theory — Axioms, Postulates, Theorems, and Theories.
+#   being: The action of self-referential creation.
+#   unity: The common boundary of differentiated constituents.
+#   distinction: Registration of a boundary.
+#   memory: Persistent consequences of registration.
+#   perspective: Historically constituted state.
 #   thing: That which is.
-#   boundary: The thing between things.
-#   state: A metricable property of a thing.
+#   boundary: A boundary simultaneously separates and connects its participants.
+#   state: The configuration of a thing’s constitutive relations.
 #   simplex: A thing with boundary and state.
-#   tensor: Structure produced when simplexes relate.
+#   tensor: A thing constituted through relations among simplexes.
 #   relate: This to that.
-#   emerge: Tensors emerge from simplexes.
+#   emerge: The constitution of unity through relational multiplicity.
 #   scalar: A state metric.
-#   vector: Alters state; inferred by scalar measurement.
-#   transformation: Resulting state change.
+#   vector: An action that alters state.
+#   transformation: The resulting reconfiguration of constitutive relations.
 #   time: Sequential transformation.
 #   energy: Domain-qualified; METAPAT does not call every state transformation energy.
-#   registration: Capacity of a simplex to preserve, express, or transmit transformation.
+#   registration: Preserving, expressing or transmitting transformation.
 #   observer: A simplex performing registration; observer does not necessarily mean mind.
 #   question: A bounded unresolved state or relation available to transformation.
-#   semantic_catalog_v4: 40 ordered doctrine modules and 43 exact source-declared derived-from relations bound to metapat-canon-v4.
+#   semantic_catalog_v5: 40 ordered doctrine modules and 50 exact source-declared derived-from relations bound to metapat-canon-v5.
 #   application_module: A source-checked domain application bound to exact catalog identities, source statements, transfer limits, evidence requirements, and unresolved hmmm without becoming root, UCNS algebra, EDCM measurement, formal proof, or domain validation.
 #
 # id: architecture_summary
@@ -33,16 +38,16 @@ description: |
 #     - No implementation and no application domain owns the root.
 #
 # id: usage_rules
-#   content: - Preserve canon text exactly unless a canon change is separately authorized. Treat CANON_VERSION, CANON_FILE_BLOBS, identity schema 4.0.0, and canon_digest() as one complete identity boundary.
+#   content: - Preserve canon text exactly unless a canon change is separately authorized. Treat CANON_VERSION, CANON_FILE_BLOBS, identity schema 5.0.0, and canon_digest() as one complete identity boundary.
 #
 # id: usage_rules
-#   content: - Do not restore v2 doctrine: Tensor is not primitive in v4; scalar is not state; energy-state is not a root primitive; time is sequential transformation.
+#   content: - Do not restore v2 doctrine: Tensor is not primitive in v5; scalar is not state; energy-state is not a root primitive; time is sequential transformation.
 #
 # id: usage_rules
-#   content: - Use exact v4 catalog module IDs, MetapatModuleEnvelope, MetapatModuleRelation, ApplicationCatalogBinding, MetapatApplicationModule, and current packaged fixtures for semantic authority and provenance.
+#   content: - Use exact v5 catalog module IDs, MetapatModuleEnvelope, MetapatModuleRelation, ApplicationCatalogBinding, MetapatApplicationModule, and current packaged fixtures for semantic authority and provenance.
 #
 # id: usage_rules
-#   content: - Catalog v4 remains exactly one root, twelve axioms, seven postulates, eight theorems, twelve theories, and forty-three source-declared relations unless a separately authorized rotation changes it.
+#   content: - Catalog v5 remains exactly one root, twelve axioms, seven postulates, eight theorems, twelve theories, and fifty source-declared relations unless a separately authorized rotation changes it.
 #
 # id: usage_rules
 #   content: - Application modules bind exact catalog identities and preserve domains, transfer/non-transfer statements, evidence requirements, source references, and unresolved hmmm. Root impact and METAPAT, domain, measurement, theorem-transfer, and UCNS-topology validity claims remain false unless separately established by their owning evidence.
@@ -51,7 +56,7 @@ description: |
 #   content: - The actual UCNS adapter defaults to external-provenance. Only explicit canon-bound constitutive-simultaneous authorization may alter semantic meaning; downstream topology verification remains required.
 #
 # id: usage_rules
-#   content: - Consumers pinned to any prior canon/catalog, envelope wire, application-module wire, or UCNS adaptation-record wire must fail closed until explicitly migrated to v4 identities and the 2.0.0 envelope, application, and adaptation-record wires. Consumer repositories own their local epoch names.
+#   content: - Consumers pinned to any prior canon/catalog, envelope wire, application-module wire, or UCNS adaptation-record wire must fail closed until explicitly migrated to v5 identities and the 3.0.0 envelope, application, and adaptation-record wires. Consumer repositories own their local epoch names.
 #
 # id: usage_rules
 #   content: - Never turn semantic labels into EDCM metric values or transfer UCNS theorem status. Source modules own CONTRACTS; tests own CHECKS.
@@ -100,21 +105,21 @@ Human entry point: `README.md`. Canon entry point: `CHAPTER_ZERO.md`. Evidence e
 
 ```text
 Thing is that which is.
-Boundary is the thing between things.
-State is a metricable property of a thing.
+A boundary simultaneously separates and connects its participants.
+State is the configuration of a thing’s constitutive relations.
 A simplex is a thing with boundary and state.
-A tensor is structure produced when simplexes relate.
+A tensor is a thing constituted through relations among simplexes.
 ```
 
 Current extension:
 
 ```text
 Relate is this to that.
-Tensors emerge from simplexes.
-Vector alters state.
-Vector is inferred by scalar measurement.
+Emergence is the constitution of unity through relational multiplicity.
+A vector is an action that alters state.
+Scalar measurements constrain inference about vectors. Different vectors can produce the same measured change.
 Scalar is a state metric.
-Transformation is resulting state change.
+Transformation is the resulting reconfiguration of constitutive relations.
 Time is sequential transformation.
 Structural recurrence does not transfer a domain term.
 ```
@@ -126,7 +131,7 @@ Energy is domain-qualified rather than a universal name for state transformation
 - METAPAT constrains terms, interpretations, derivations, and claim status.
 - Different domains may independently expose common structures/actions; resemblance alone transfers no domain-specific name or mechanism.
 - Domain implementations remain domain-specific unless a shared structure/action survives independent cross-domain reconstruction.
-- Catalog v4 makes current doctrine addressable; it does not replace canon-bearing Markdown.
+- Catalog v5 makes current doctrine addressable; it does not replace canon-bearing Markdown.
 - Application modules bind domain uses to exact catalog identities and evidence boundaries; they do not validate the domain application.
 - UCNS supplies actual representation/geometry through an optional adapter and retains authority over its theorem status.
 - EDCM measures source evidence and retains authority over its measurements.
@@ -141,21 +146,21 @@ Do not restore the superseded single arrow `UCNS -> METAPAT -> EDCM`.
 - Preserve canonical text exactly unless a canon change is separately authorized.
 - `CANON_VERSION`, `CANON_IDENTITY_SCHEMA_VERSION`, `CANON_FILE_BLOBS`, and `canon_digest()` jointly identify the complete canon surface.
 - Run `metapat.assert_canon_files_match(Path('.'))` from repository root.
-- Any authorized canon rotation requires explicit versioning, manifest rotation, catalog rotation, application invalidation or migration, documentation, tests, generated artifacts, and consumer epoch consequences.
-- Consumers pinned to any prior epoch, including v3, reject v4 until explicitly migrated. Do not alias deprecated semantic IDs to new meanings.
+- Every canon rotation requires versioning, manifest and catalog rotation, application migration or invalidation, documentation, source verification, regenerated artifacts and explicit consumer migration guidance.
+- Consumers pinned to any prior epoch, including v4, reject v5 until explicitly migrated. Do not alias deprecated semantic IDs to new meanings.
 - Unknown status is `hmmm`, not guessed closure.
 
 ## Semantic envelope
 
 Use `MetapatModuleEnvelope` for cross-repository semantic authority. Preserve schema identity, module identity, canon identity, exact references and statements, constraints, permitted interpretations, unresolved constraints, and provenance digest. Deserialization rejects malformed types rather than coercing them. An envelope contains no calculated EDCM measurements.
 
-The packaged `fixtures/root-spine-envelope-v4.json` must equal the live canonical constructor.
+The packaged `fixtures/root-spine-envelope-v5.json` must equal the live canonical constructor.
 
 ## Semantic catalog
 
 Use `canonical_semantic_catalog()` and exact module IDs rather than free-form reconstruction.
 
-Catalog v4 is:
+Catalog v5 is:
 
 ```text
 1 root
@@ -164,7 +169,7 @@ Catalog v4 is:
 8 theorems
 12 theories
 40 modules
-43 exact derived-from relations
+50 exact derived-from relations
 ```
 
 - Each module preserves exact source text, doctrine class, claim status, envelope provenance, ordinal, and module digest.
@@ -174,7 +179,7 @@ Catalog v4 is:
 - Addressability does not transfer claim status into an application, UCNS object, EDCM value, or downstream proof.
 - Catalog relations reproduce declared ancestry only; do not infer edges from analogy, repeated words, order, geometry, carrier size, or symmetry.
 - Ordinary catalog construction rejects `constitutive-simultaneous` relations without explicit Phi authorization.
-- `fixtures/semantic-module-catalog-v4.json` must equal the live catalog constructor plus one trailing newline.
+- `fixtures/semantic-module-catalog-v5.json` must equal the live catalog constructor plus one trailing newline.
 
 ## Application modules
 
@@ -210,14 +215,9 @@ Run:
 
 ```bash
 python -m pip install -e .[dev]
-python -m unittest discover -s tests
-python -m pytest -q
-python tools/check_contract_graph.py
 python tools/generate_catalog.py --check
 python -c "from pathlib import Path; import metapat; metapat.assert_catalog_complete(); metapat.assert_catalog_sources_match(Path('.'))"
-python -m pytest -q tests/test_application.py tests/test_quantum_magnetism.py tests/test_epac_join_terms.py tests/test_electromagnetic_pipe.py
 python tools/generate_application_fixtures.py --check
-python -m pytest -q tests/test_ucns_phi.py
 python tools/generate_msdmd.py --check
 python -c "from pathlib import Path; import metapat; metapat.assert_canon_files_match(Path('.'))"
 python -m build

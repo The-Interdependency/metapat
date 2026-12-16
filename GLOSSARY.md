@@ -1,8 +1,12 @@
 # Glossary
 
+## being
+
+The action of self-referential creation.
+
 ## boundary
 
-The thing between things.
+A boundary simultaneously separates and connects its participants.
 
 ## consciousness
 
@@ -10,7 +14,7 @@ One possible registration mode. Consciousness is not required for boundary, stat
 
 ## distinction
 
-Registered differentiation.
+The registration of a boundary.
 
 ## domain
 
@@ -22,7 +26,7 @@ The rule that structural recurrence does not transfer a domain-specific term. A 
 
 ## emerge
 
-Tensors emerge from simplexes.
+The constitution of unity through relational multiplicity.
 
 ## energy
 
@@ -32,9 +36,29 @@ A domain-qualified term. METAPAT may compare structures involving state, vector,
 
 A domain term or formalism used to clarify METAPAT without redefining the root.
 
+## interdependence
+
+Reciprocal dependence of participants for their roles in a shared relation.
+
+## memory
+
+The persistence of consequences of registration.
+
+## multiplicity
+
+Internal differentiation of unity.
+
+## observation
+
+Registration through sequential transformative emergence.
+
 ## observer
 
 A simplex performing registration.
+
+## perspective
+
+Historically constituted state.
 
 ## question
 
@@ -46,7 +70,7 @@ A persistent state alteration that preserves the consequence of interaction beyo
 
 ## registration
 
-The capacity of a simplex to preserve, express, or transmit transformation.
+Preserving, expressing or transmitting transformation.
 
 ## relate
 
@@ -54,7 +78,7 @@ This to that.
 
 ## relation
 
-The result or structure of relating.
+The result or structure of relating. Every existing relation is itself a thing with state.
 
 ## scalar
 
@@ -62,21 +86,15 @@ A state metric.
 
 ## simplex
 
-A thing with boundary and state.
-
-A simplex may be constructed below the level at which it participates as a whole.
+A simplex is a thing with boundary and state. A simplex is primitive where it participates as a whole.
 
 ## state
 
-A metricable property of a thing.
-
-State is not measurement.
+The configuration of a thing’s constitutive relations.
 
 ## tensor
 
-Structure produced when simplexes relate.
-
-A tensor is a thing and may itself become a simplex when it has boundary and state.
+A thing constituted through relations among simplexes.
 
 ## thing
 
@@ -88,8 +106,12 @@ Sequential transformation.
 
 ## transformation
 
-Resulting state change.
+The resulting reconfiguration of constitutive relations.
+
+## unity
+
+The common boundary of differentiated constituents.
 
 ## vector
 
-Alters state; inferred by scalar measurement.
+An action that alters state.

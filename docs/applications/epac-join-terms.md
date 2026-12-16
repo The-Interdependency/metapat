@@ -15,7 +15,7 @@ METAPAT owns the spine vocabulary and this license. EPAC owns the typed join-ter
 | `metapat.root_spine` | customs-boundary | METAPAT supplies the semantic spine while EPAC retains its domain-qualified names, schemas, constructors, and evidence obligations. |
 | `metapat.axiom.1.thing` | stored-join-term | EPAC uses Thing as the semantic role of one stored typed join term, not a formula bag, residue list, or count. |
 | `metapat.axiom.2.boundary` | join-boundary | EPAC uses Boundary for named ordered slots, explicit holes and leftovers, and the stored window k. |
-| `metapat.axiom.3.state` | origin-state | EPAC uses State for domain-qualified phase and capacity as metricable properties of a declared origin; stored property values are not scalar observations. |
+| `metapat.axiom.3.state` | origin-state | EPAC treats phase and capacity as aspects of the configuration of a declared origin. Scalar readings describe those aspects. |
 | `metapat.axiom.4.simplex` | scale-origin | EPAC treats one complete scale origin O(S_n), with its boundary and state, as a Simplex-role object. |
 | `metapat.axiom.5.tensor` | multi-origin-tensor | EPAC uses Tensor for the structure formed by all declared S0 through S6 origins and their authored relations; a flattened bag is not that object. |
 | `metapat.axiom.6.relate` | authored-near-join | EPAC records only authored adjacent-scale joins and does not infer ancestry from analogy, shared counts, or shared geometry. |

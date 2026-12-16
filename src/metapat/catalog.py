@@ -14,7 +14,7 @@
 #   user_data_boundary: exact canon statements and references only
 #   admin_only: false
 #   tests: tests.test_catalog
-#   rollout: importable_package and packaged semantic-module-catalog-v4 fixture
+#   rollout: importable_package and packaged semantic-module-catalog-v5 fixture
 #   rollback: restore the prior catalog epoch while preserving historical identity
 #   requires: metapat_canon_core, metapat_module_envelope, metapat_semantic_relations, metapat_semantic_catalog_builder
 #   since: 2026-07-21
@@ -104,7 +104,7 @@ from .relations import CLAIM_STATUSES, MetapatModuleRelation
 
 CATALOG_SCHEMA_ID = "metapat.semantic-catalog"
 CATALOG_SCHEMA_VERSION = "1.0.0"
-CATALOG_VERSION = "metapat-semantic-catalog-v4"
+CATALOG_VERSION = "metapat-semantic-catalog-v5"
 DOCTRINE_CLASSES = frozenset({"root", "axiom", "postulate", "theorem", "theory"})
 EXPECTED_MODULE_COUNTS = {"root": 1, "axiom": 12, "postulate": 7, "theorem": 8, "theory": 12}
 EXPECTED_MODULE_COUNT = sum(EXPECTED_MODULE_COUNTS.values())
@@ -217,6 +217,8 @@ class MetapatSemanticCatalog:
         if ordinals != list(range(len(modules))):
             raise ValueError("catalog ordinals must be contiguous and ordered from zero")
         expected_canon = self.canon_digest or canon_digest()
+        if (self.canon_version, expected_canon) != (CANON_VERSION, canon_digest()):
+            raise ValueError("catalog requires the current canon version and digest")
         if any(item.envelope.canon_digest != expected_canon for item in modules):
             raise ValueError("every catalog module must bind the catalog canon digest")
         known = set(module_ids)
