@@ -1,4 +1,4 @@
-# LLM Instructions for m
+# LLM Instructions for metapat
 
 ## Project Overview
 METAPAT is the canonical semantic authority for Meta Energy Theory. Canon v5 describes thing, simplex and tensor as simultaneous roles, defines state through constitutive relations and makes domain qualification explicit: structural resemblance does not transfer a domain term, mechanism, evidence standard, or conservation law. Catalog v5 makes the current root, axiom, postulate, theorem, and theory surfaces addressable without transferring domain, measurement, theorem, or UCNS validity.
