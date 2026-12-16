@@ -1,42 +1,46 @@
 # Meta Energy Theory Theorems
 
-Theorems are derived statements. They are not root. They must reduce back to the axioms without importing a domain as owner.
+These are internal consequences of the stated premises. Each argument identifies the assumptions it uses.
 
 ## First Theorem: Boundary Requires Multiplicity
 
-If boundary is the thing between things, one thing alone has no boundary.
+Every unity has mutually differentiated constituents by Axiom 2. Conversely, coexisting constituents share a common boundary that constitutes their unity.
 
-Therefore boundary requires more than one thing.
+The same mutual boundary separates and connects its participants. Each depends on the others for its role in that relation. This is relational interdependence.
 
 ## Second Theorem: Simplex Closure
 
-If a thing has boundary and state, it satisfies the simplex definition.
+Take any thing. It has a boundary by Axioms 1 and 2 and a configuration of constitutive relations by Axioms 2 and 3.
 
-Therefore thing + boundary + state closes as simplex.
+It therefore satisfies Axiom 4. Every simplex is a thing by that same definition, so thing and simplex have the same extension.
 
 ## Third Theorem: Tensor Emergence
 
-If simplexes relate and tensor is the structure produced when simplexes relate, a tensor emerges from related simplexes.
+Each constituent of a unity is a thing and hence a simplex by Theorem 2. Their constitutive relations make the unity a tensor by Axiom 5.
+
+Every tensor is itself a thing. Thus thing, simplex and tensor apply to the same beings, respectively in existence, participation as a whole and internal constitution.
+
+By Axiom 7 this constitution is emergence. No delay between the constituents and their whole follows.
 
 ## Fourth Theorem: Recursive Closure
 
-If a tensor is a thing, then a tensor with boundary and state satisfies the simplex definition.
+Apply Theorems 2 and 3 to any constitutive relation, itself a thing by Axiom 6. It has state and is both simplex and tensor.
 
-Therefore tensor construction may recurse through simplex closure.
+The same reasoning applies to its own relations. State is recursively constituted. Primitiveness belongs to participation at a scale (Axiom 4).
+
+Recursive applicability alone specifies neither a count of distinct things nor a sequence of events.
 
 ## Fifth Theorem: Scalar and Vector Are Distinct
 
-If scalar is a state metric and vector alters state, scalar measures what vector alters.
+A scalar measures a configuration (Axioms 3 and 9). A vector alters it (Axiom 8). These roles differ.
 
-Therefore scalar and vector are not the same kind of thing.
-
-Vector is inferred through scalar measurement of state change.
+For a measured value of 1, adding one and doubling both yield 2. Even exact endpoints can leave the action underdetermined.
 
 ## Sixth Theorem: Transformation Produces Time by Sequence
 
-If vector alters state, the resulting state change is transformation.
+A state alteration reconfigures constitutive relations (Axioms 3, 8 and 10). An ordered succession of these reconfigurations satisfies Axiom 11.
 
-If transformations occur sequentially, there is time.
+Registration can preserve this order. The order of a description of nested wholes alone establishes no succession of transformations.
 
 ## Seventh Theorem: Domain Terms Do Not Transfer by Structure Alone
 

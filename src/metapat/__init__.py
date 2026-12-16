@@ -14,7 +14,7 @@
 #   user_data_boundary: none
 #   admin_only: false
 #   tests: tests.test_contracts, tests.test_envelope, tests.test_catalog, tests.test_relations, tests.test_application, tests.test_quantum_magnetism, tests.test_epac_join_terms, tests.test_electromagnetic_pipe, tests.test_canon_integrity, tests.test_ucns_phi, tests.test_ucns_bridge, tests.test_packaging
-#   rollout: importable_package version 0.8.0
+#   rollout: importable_package version 0.9.0
 #   rollback: restore only with the matching canon epoch
 #   requires: metapat_canon_core, metapat_module_envelope, metapat_semantic_relations, metapat_semantic_catalog, metapat_application_module_schema, metapat_quantum_magnetism_application, metapat_epac_join_terms_application, metapat_electromagnetic_pipe_application, metapat_validation_contracts, metapat_ucns_phi_policy, optional metapat_ucns_adapter
 #   since: 2026-07-21
@@ -63,7 +63,7 @@
 #   class: packaging
 # === END CONTRACTS ===
 
-__version__ = "0.8.0"
+__version__ = "0.9.0"
 
 from .application import (
     APPLICATION_BINDING_SCHEMA_ID,
@@ -205,7 +205,7 @@ from .validation import (
     simplex_closes,
     tensor_emerges,
     transformation_produces_time,
-    vector_inferred_by_scalar,
+    scalar_change_observed,
 )
 
 __all__ = [
@@ -327,5 +327,5 @@ __all__ = [
     "transformation_produces_time",
     "validate_application_against_catalog",
     "validate_fork_authorization",
-    "vector_inferred_by_scalar",
+    "scalar_change_observed",
 ]

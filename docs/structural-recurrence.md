@@ -64,28 +64,11 @@ Use `adjudicate_recurrence` to construct a decision from validated evidence.
 
 ## Verification and limits
 
-Run `python -m pytest -q tests/test_structural_recurrence.py`, then the complete
-gates in `COMPLIANCE.md`. Regenerate metadata with
-`python tools/generate_msdmd.py` when source obligations or test declarations
-change; check it with `python tools/generate_msdmd.py --check`.
-
-The base suite checks the sealed synthetic Stack handoff fixture. To replay it
-through the real producer, check out the exact Stack commit recorded in the work
-graph, then run:
-
-```bash
-STACK_SOURCE_ROOT=/absolute/path/to/exact-stack-checkout \
-  python -m pytest -q tests/test_stack_recurrence_handoff.py
-```
-
-The required CI integration job performs that checkout and replay. It rejects a
-different commit, changed producer module bytes, changed emitted records, or a
-receipt that cannot be independently recomputed. This is compatibility and
-boundary evidence, not a geometric comparison or empirical recurrence result.
-
-The tests check these encoded contracts. A supplied proof ID is retained and
-required for `SAME_STRUCTURE`; this module does not verify the proof itself.
-A catalog binding supplies provenance, not domain truth or a UCNS theorem.
+The Stack integration job in [CI](../.github/workflows/ci.yml) checks out the
+pinned producer, verifies the commit and module bytes, replays the fixture
+inputs and compares the emitted records. This establishes compatibility only.
+A supplied proof ID is required for `SAME_STRUCTURE`. The classifier cannot
+verify that proof or confer geometric validity.
 
 ## hmmm
 

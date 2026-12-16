@@ -81,7 +81,7 @@ repository; the aggregate public identity remains SHA-256.
 #
 # id: metapat_canon_identity_schema_current
 #   given: the public canon identity shape is inspected
-#   then: schema version 4.0.0 names the v4 field set and no earlier schema version is reused
+#   then: schema version 5.0.0 names the v5 field set and no earlier schema version is reused
 #   class: safety
 #
 # id: metapat_canon_manifest_complete
@@ -107,24 +107,24 @@ import json
 from pathlib import Path
 from typing import Any, Mapping
 
-CANON_VERSION = "metapat-canon-v4"
-CANON_IDENTITY_SCHEMA_VERSION = "4.0.0"
+CANON_VERSION = "metapat-canon-v5"
+CANON_IDENTITY_SCHEMA_VERSION = "5.0.0"
 
 ROOT_SPINE: tuple[str, ...] = (
     "Thing is that which is.",
-    "Boundary is the thing between things.",
-    "State is a metricable property of a thing.",
+    "A boundary simultaneously separates and connects its participants.",
+    "State is the configuration of a thing’s constitutive relations.",
     "A simplex is a thing with boundary and state.",
-    "A tensor is structure produced when simplexes relate.",
+    "A tensor is a thing constituted through relations among simplexes.",
 )
 
 PRIMITIVE_EXTENSION: tuple[str, ...] = (
     "Relate is this to that.",
-    "Tensors emerge from simplexes.",
-    "Vector alters state.",
-    "Vector is inferred by scalar measurement.",
+    "Emergence is the constitution of unity through relational multiplicity.",
+    "A vector is an action that alters state.",
+    "Scalar measurements constrain inference about vectors. Different vectors can produce the same measured change.",
     "Scalar is a state metric.",
-    "Transformation is resulting state change.",
+    "Transformation is the resulting reconfiguration of constitutive relations.",
     "Time is sequential transformation.",
     "Structural recurrence does not transfer a domain term.",
 )
@@ -134,15 +134,15 @@ DOMAIN_QUALIFICATION_DEFINITION = "Structural recurrence does not transfer a dom
 ENERGY_THEORY_QUESTION = "What questions do I ask?"
 
 # Exact Git blob SHA-1 identities of the canon-bearing Markdown files on the
-# canon-v4 source epoch. Git blob identities bind file bytes including length.
+# canon-v5 source epoch. Git blob identities bind file bytes including length.
 CANON_FILE_BLOBS: Mapping[str, str] = {
-    "AXIOMS.md": "90b7fea71369f08bee09d4fa100491a66e0c498e",
-    "CHAPTER_ZERO.md": "d820a5855867569e97f46bdd15bbd9ff3a67706c",
+    "AXIOMS.md": "2a7fe06fe94c24a1bd7f8dca2a9423fe6e20ea33",
+    "CHAPTER_ZERO.md": "d00d6296b6ab6bbf620c2090b9ab59185e2d0e66",
     "DOMAIN_RESTRAINT.md": "8d3626384c55350832767ba6f4fa913f48a5afd0",
-    "GLOSSARY.md": "4976050700ccf538400f02d78e4cdf9082331a58",
-    "POSTULATES.md": "e6003140a569e26fbe22ac63f34c0525b27cab48",
-    "THEOREMS.md": "1cc788af8549ec6e84391ad1a6a8fe53a26610cb",
-    "THEORIES.md": "9b351be6273872c6243898ae3aa6c38bcbef301b",
+    "GLOSSARY.md": "bd8b2b04014c728f289d1bcb28cfb8830b16b758",
+    "POSTULATES.md": "9dff0443adc9054784bfa789169be541722e4068",
+    "THEOREMS.md": "c960d3846c3aba8d4805ce4e8fc7b74aba1f5aee",
+    "THEORIES.md": "d698617895a3684a0fe0f762b1e03a7dfb52b533",
 }
 
 
@@ -178,20 +178,28 @@ def definitions() -> dict[str, str]:
 
     return {
         "METAPAT": "Meta Energy Theory — Axioms, Postulates, Theorems, and Theories.",
+        "being": "The action of self-referential creation.",
+        "unity": "The common boundary of differentiated constituents.",
+        "multiplicity": "Internal differentiation of unity.",
+        "distinction": "The registration of a boundary.",
+        "memory": "The persistence of consequences of registration.",
+        "perspective": "Historically constituted state.",
+        "observation": "Registration through sequential transformative emergence.",
+        "interdependence": "Reciprocal dependence of participants for their roles in a shared relation.",
         "thing": "That which is.",
-        "boundary": "The thing between things.",
-        "state": "A metricable property of a thing.",
+        "boundary": "A boundary simultaneously separates and connects its participants.",
+        "state": "The configuration of a thing’s constitutive relations.",
         "simplex": "A thing with boundary and state.",
-        "tensor": "Structure produced when simplexes relate.",
+        "tensor": "A thing constituted through relations among simplexes.",
         "relate": "This to that.",
-        "emerge": "Tensors emerge from simplexes.",
+        "emerge": "The constitution of unity through relational multiplicity.",
         "scalar": "A state metric.",
-        "vector": "Alters state; inferred by scalar measurement.",
-        "transformation": "Resulting state change.",
+        "vector": "An action that alters state.",
+        "transformation": "The resulting reconfiguration of constitutive relations.",
         "time": TIME_DEFINITION,
         "domain_qualification": DOMAIN_QUALIFICATION_DEFINITION,
         "energy": "A domain-qualified term; METAPAT does not call every state transformation energy.",
-        "registration": "Capacity of a simplex to preserve, express, or transmit transformation.",
+        "registration": "Preserving, expressing or transmitting transformation.",
         "observer": "A simplex performing registration; observer does not necessarily mean mind.",
         "question": "A bounded unresolved state or relation available to transformation.",
     }

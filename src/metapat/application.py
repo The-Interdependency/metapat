@@ -81,8 +81,8 @@
 #   class: safety
 #
 # id: metapat_application_epoch_migration_fail_closed
-#   given: a v4 application module or a record declaring the prior application wire schema
-#   then: the v4 and pre-v4 parser epochs cannot silently accept one another
+#   given: a v5 application module or a record declaring the prior application wire schema
+#   then: the v5 and pre-v5 parser epochs cannot silently accept one another
 #   class: safety
 # === END CONTRACTS ===
 
@@ -95,7 +95,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Iterable, Mapping
 
-from .catalog import MetapatSemanticCatalog, SemanticCatalogModule
+from .catalog import CATALOG_VERSION, MetapatSemanticCatalog, SemanticCatalogModule
 
 APPLICATION_SCHEMA_ID = "metapat.application-module"
 APPLICATION_SCHEMA_VERSION = "2.0.0"
@@ -271,6 +271,8 @@ class MetapatApplicationModule:
         if len(refs) != len(statements):
             raise ValueError("source_statement_refs and source_statements must have equal length")
         _text(self.catalog_version, "catalog_version")
+        if self.catalog_version != CATALOG_VERSION:
+            raise ValueError("application requires the current catalog version")
         catalog_digest = _hex_digest(self.catalog_digest, "catalog_digest")
         bindings = tuple(self.catalog_bindings)
         if not bindings or any(not isinstance(item, ApplicationCatalogBinding) for item in bindings):

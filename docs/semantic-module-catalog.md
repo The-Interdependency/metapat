@@ -1,4 +1,4 @@
-# METAPAT semantic module catalog v4
+# METAPAT semantic module catalog v5
 
 ## Purpose
 
@@ -13,14 +13,14 @@ It contains exactly:
 8 theorem modules
 12 theory modules
 40 modules total
-43 exact derived-from relations
+50 exact derived-from relations
 ```
 
 Each entry carries a strict `MetapatModuleEnvelope`, doctrine class, claim status, contiguous ordinal, and deterministic module digest. The complete catalog carries the exact METAPAT canon identity and a deterministic catalog digest.
 
 ## Current canon relationship
 
-Catalog v4 is bound to `metapat-canon-v4`.
+Catalog v5 is bound to `metapat-canon-v5`.
 
 The root begins:
 
@@ -44,7 +44,7 @@ Time
 Domain Qualification
 ```
 
-Tensor is constructed from related simplexes. Scalar is a state metric. Vector alters state and is inferred by scalar measurement. Domain-specific terms, including energy, require independent domain license.
+Tensor is constructed from related simplexes. Scalar is a state metric. Scalar measurements constrain inference about vectors. Different vectors can produce the same measured change. Domain-specific terms, including energy, require independent domain license.
 
 ## Identity layers
 
@@ -93,7 +93,7 @@ applies
 constitutive-simultaneous
 ```
 
-Catalog v4 materializes only exact `Derived from:` declarations present in `THEORIES.md`. It does not infer ancestry from similar wording, analogy, ordering, geometry, carrier size, or repeated terms.
+Catalog v5 materializes only exact `Derived from:` declarations present in `THEORIES.md`. It does not infer ancestry from similar wording, analogy, ordering, geometry, carrier size, or repeated terms.
 
 `constitutive-simultaneous` is recognized by the shared vocabulary but is prohibited inside an ordinary catalog unless separately backed by explicit canon-bound `UCNSForkAuthorization`. Theory ancestry is not payload containment.
 
@@ -128,7 +128,7 @@ print(catalog.catalog_digest)
 The installed package includes:
 
 ```text
-metapat/fixtures/semantic-module-catalog-v4.json
+metapat/fixtures/semantic-module-catalog-v5.json
 ```
 
 It must remain byte-identical to `canonical_semantic_catalog().to_json()` plus one trailing newline.

@@ -23,67 +23,77 @@ Structural resemblance does not transfer a domain term, mechanism, evidence stan
 
 A domain term applies only where that domain independently licenses it.
 
-## 1. Structure
+## 1. Being, unity and state
 
-### First Axiom: Thing
+### 1. Thing
 
 Thing is that which is.
 
-A solitary thing has no boundary.
+Being is the action of self-referential creation.
 
-### Second Axiom: Boundary
+A thing is itself the boundary separating its existence from nothing. Nothing requires no boundary of its own.
 
-Boundary is the thing between things.
+### 2. Boundary
 
-Boundary requires more than one thing.
+A boundary simultaneously separates and connects its participants.
 
-### Third Axiom: State
+A mutual boundary is the thing between things. Unity is the common boundary of its constituents. Their mutual boundaries differentiate them within that unity.
 
-State is a metricable property of a thing.
+Every thing is a unity of related constituents. Coexisting things share a common boundary that is itself their whole.
 
-State is not measurement.
+Unity and multiplicity imply one another. Neither precedes the other in time by definition.
 
-### Fourth Axiom: Simplex
+### 3. State
+
+State is the configuration of a thing’s constitutive relations.
+
+A measurement registers an aspect of that configuration. State exists independently of its measurement.
+
+### 4. Simplex
 
 A simplex is a thing with boundary and state.
 
 A simplex is primitive where it participates as a whole.
 
-### Fifth Axiom: Tensor
+### 5. Tensor
 
-A tensor is structure produced when simplexes relate.
+A tensor is a thing constituted through relations among simplexes.
 
-A tensor is a thing.
+Those relations belong to the constitution of the whole. An arbitrary comparison alone establishes no such constitution.
 
-## 2. Action
+## 2. Relation, emergence and action
 
-### Sixth Axiom: Relate
+### 6. Relate
 
 Relate is this to that.
 
 Geometry is one possible relation, not the definition of relate.
 
-### Seventh Axiom: Emerge
+Every existing relation is itself a thing.
 
-Tensors emerge from simplexes.
+### 7. Emerge
 
-### Eighth Axiom: Vector
+Emergence is the constitution of unity through relational multiplicity.
 
-Vector alters state.
+A whole participates in the constitution of its constituents through their shared boundary. They constitute the whole through their relations.
 
-Vector is inferred by scalar measurement.
+### 8. Vector
 
-## 3. Measurement and Result
+A vector is an action that alters state.
 
-### Ninth Axiom: Scalar
+Scalar measurements constrain inference about vectors. Different vectors can produce the same measured change.
+
+## 3. Measurement, transformation and time
+
+### 9. Scalar
 
 Scalar is a state metric.
 
-### Tenth Axiom: Transformation
+### 10. Transformation
 
-Transformation is resulting state change.
+Transformation is the resulting reconfiguration of constitutive relations.
 
-### Eleventh Axiom: Time
+### 11. Time
 
 Time is sequential transformation.
 
@@ -91,26 +101,19 @@ Registration may preserve time.
 
 Registration does not produce time.
 
-### Twelfth Axiom: Domain Qualification
+### 12. Domain Qualification
 
 Structural recurrence does not transfer a domain term.
 
 A domain term applies only where that domain independently licenses it.
 
-Energy is domain-qualified. A domain may identify energy in structures involving state, vector, transformation, and time, but METAPAT does not call all such structures energy.
+Energy is domain-qualified. METAPAT does not call every state transformation energy merely because state, vector, transformation, and time are present.
 
-## 4. Recursion
+## 4. Recursive composition
 
-```text
-Thing + Thing -> Boundary
-Thing + Boundary + State -> Simplex
-Simplexes Relate -> Tensor Emerges
-Tensor -> Thing
-Thing + Boundary + State -> Simplex
-Repeat
-```
+A word offers a way to ask the question. In a sentence it participates as one word. Within the word, the letters and their order still matter. Reading “st” as part of a word need never erase the difference between “st” and “ts”. A construction that retains only the letter counts loses that distinction.
 
-Construction history does not prevent a thing from participating as primitive when treated as a whole.
+The word illustrates simultaneous roles. Its spelling alone cannot establish which relations carry meaning. That remains a question for language.
 
 ## 5. Postulates
 
@@ -120,7 +123,7 @@ Different domains may independently expose common structures and actions.
 
 Cross-domain comparison may recover shared structure without making domains identical.
 
-Similarity does not transfer domain-specific names or mechanisms.
+Similarity does not transfer domain-specific names, mechanisms, evidence standards, or conservation laws.
 
 ### Second Postulate: Explicationary Use
 
@@ -130,19 +133,27 @@ A domain term may not redefine the root.
 
 ### Third Postulate: Recursive Closure
 
-A tensor may participate as a thing.
+Treat every constituent, including each constitutive relation, as a unity in its own right.
 
-A tensor with boundary and state is a simplex.
+Follow the same construction at every scale. A stopping point chosen for description establishes no indivisible constituent.
 
 ### Fourth Postulate: Registration Plurality
 
-Any simplex capable of preserving, expressing, or transmitting transformation may perform registration.
+Registration preserves, expresses, or transmits transformation. An observer is a simplex performing registration.
 
-Consciousness is one registration mode, not the parent ontology.
+Distinction is the registration of a boundary.
+
+Observation proceeds through sequential transformative emergence. An emergent observer registers emergence through successive reconfigurations of its own relations.
+
+Consciousness is one possible mode of registration.
 
 ### Fifth Postulate: Observation Does Not Create Structure
 
-Observation may register a boundary, state, relation, transformation, or tensor without creating the structure registered.
+An observer can register a structure without creating it. Registration can change the observer while the registered boundary persists.
+
+Memory is the persistence of consequences of registration. Perspective is historically constituted state.
+
+A retained consequence participates in the configuration from which the observer registers again.
 
 ### Sixth Postulate: Cross-Domain Falsification
 
@@ -162,43 +173,49 @@ Freeze a result before independent recovery.
 
 Independent recovery tests the result, not the legitimacy of the discovery path.
 
-## 6. Core Theorems
+A simpler recovery method does not invalidate a more complex discovery method.
+
+## 6. Theorems
 
 ### First Theorem: Boundary Requires Multiplicity
 
-If boundary is the thing between things, one thing alone has no boundary.
+Every unity has mutually differentiated constituents by Axiom 2. Conversely, coexisting constituents share a common boundary that constitutes their unity.
 
-Therefore boundary requires more than one thing.
+The same mutual boundary separates and connects its participants. Each depends on the others for its role in that relation. This is relational interdependence.
 
 ### Second Theorem: Simplex Closure
 
-If a thing has boundary and state, it satisfies the simplex definition.
+Take any thing. It has a boundary by Axioms 1 and 2 and a configuration of constitutive relations by Axioms 2 and 3.
 
-Therefore thing + boundary + state closes as simplex.
+It therefore satisfies Axiom 4. Every simplex is a thing by that same definition, so thing and simplex have the same extension.
 
 ### Third Theorem: Tensor Emergence
 
-If simplexes relate and tensor is the structure produced when simplexes relate, a tensor emerges from related simplexes.
+Each constituent of a unity is a thing and hence a simplex by Theorem 2. Their constitutive relations make the unity a tensor by Axiom 5.
+
+Every tensor is itself a thing. Thus thing, simplex and tensor apply to the same beings, respectively in existence, participation as a whole and internal constitution.
+
+By Axiom 7 this constitution is emergence. No delay between the constituents and their whole follows.
 
 ### Fourth Theorem: Recursive Closure
 
-If a tensor is a thing, then a tensor with boundary and state satisfies the simplex definition.
+Apply Theorems 2 and 3 to any constitutive relation, itself a thing by Axiom 6. It has state and is both simplex and tensor.
 
-Therefore tensor construction may recurse through simplex closure.
+The same reasoning applies to its own relations. State is recursively constituted. Primitiveness belongs to participation at a scale (Axiom 4).
+
+Recursive applicability alone specifies neither a count of distinct things nor a sequence of events.
 
 ### Fifth Theorem: Scalar and Vector Are Distinct
 
-If scalar is a state metric and vector alters state, scalar measures what vector alters.
+A scalar measures a configuration (Axioms 3 and 9). A vector alters it (Axiom 8). These roles differ.
 
-Therefore scalar and vector are not the same kind of thing.
-
-Vector is inferred through scalar measurement of state change.
+For a measured value of 1, adding one and doubling both yield 2. Even exact endpoints can leave the action underdetermined.
 
 ### Sixth Theorem: Transformation Produces Time by Sequence
 
-If vector alters state, the resulting state change is transformation.
+A state alteration reconfigures constitutive relations (Axioms 3, 8 and 10). An ordered succession of these reconfigurations satisfies Axiom 11.
 
-If transformations occur sequentially, there is time.
+Registration can preserve this order. The order of a description of nested wholes alone establishes no succession of transformations.
 
 ### Seventh Theorem: Domain Terms Do Not Transfer by Structure Alone
 
@@ -212,56 +229,20 @@ If different domains may expose common structures without transferring domain id
 
 Therefore domain implementations may reveal METAPAT structure without becoming METAPAT structure by identity.
 
-## 7. Registration and Questions
+## 7. Registration, memory and perspective
 
-Registration is the capacity of a simplex to preserve, express, or transmit transformation.
-
-An observer is a simplex performing registration.
-
-An observer need not be conscious.
+An observer registers from a state already shaped by whatever it retains. The consequences that persist form memory. They participate in subsequent registration. A shared boundary can therefore persist while observers differ in what they distinguish.
 
 A question is a bounded unresolved state or relation available to transformation.
 
-Energy Theory remains a question-finder:
-
-```text
 What questions do I ask?
-```
 
-## 8. Zeroth Summary
+## 8. What follows
 
-Thing is that which is.
+Thing, simplex and tensor have the same extension under these axioms. They answer different questions. What exists? Where does it participate as a whole? Which relations constitute it?
 
-Boundary is the thing between things.
-
-State is a metricable property of a thing.
-
-A simplex is a thing with boundary and state.
-
-A tensor is structure produced when simplexes relate.
-
-Relate is this to that.
-
-Tensors emerge from simplexes.
-
-Vector alters state and is inferred by scalar measurement.
-
-Scalar is a state metric.
-
-Transformation is resulting state change.
-
-Time is sequential transformation.
-
-Different domains may independently expose common structures and actions.
-
-Structural resemblance does not transfer a domain term, mechanism, evidence standard, or conservation law.
-
-Energy is domain-qualified rather than the universal name for state transformation.
-
-Energy Theory answers: What questions do I ask?
+Structural dependence describes what constitutes a whole. Sequential transformation describes how a configuration changes. The theory of observation uses both.
 
 ## hmmm
 
-The root is intentionally open to falsification. A later domain may require a new primitive, split a presently conflated primitive, refine a definition, or falsify part of this construction.
-
-Whether the historical project name `Meta Energy Theory` remains the best name for a substrate whose universal layer no longer names every transformation as energy is unresolved. Naming may not repair ontology.
+Which retained relations change the next registration? Hold the encounter fixed, vary the relevant history and compare what the observer distinguishes. A difference needs an account of how the retained configuration carried it.

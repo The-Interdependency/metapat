@@ -18,19 +18,27 @@ A domain term may not redefine the root.
 
 ## Third Postulate: Recursive Closure
 
-A tensor may participate as a thing.
+Treat every constituent, including each constitutive relation, as a unity in its own right.
 
-A tensor with boundary and state is a simplex.
+Follow the same construction at every scale. A stopping point chosen for description establishes no indivisible constituent.
 
 ## Fourth Postulate: Registration Plurality
 
-Any simplex capable of preserving, expressing, or transmitting transformation may perform registration.
+Registration preserves, expresses, or transmits transformation. An observer is a simplex performing registration.
 
-Consciousness is one registration mode, not the parent ontology.
+Distinction is the registration of a boundary.
+
+Observation proceeds through sequential transformative emergence. An emergent observer registers emergence through successive reconfigurations of its own relations.
+
+Consciousness is one possible mode of registration.
 
 ## Fifth Postulate: Observation Does Not Create Structure
 
-Observation may register a boundary, state, relation, transformation, or tensor without creating the structure registered.
+An observer can register a structure without creating it. Registration can change the observer while the registered boundary persists.
+
+Memory is the persistence of consequences of registration. Perspective is historically constituted state.
+
+A retained consequence participates in the configuration from which the observer registers again.
 
 ## Sixth Postulate: Cross-Domain Falsification
 

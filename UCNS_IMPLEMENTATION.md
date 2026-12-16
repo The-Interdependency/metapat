@@ -83,7 +83,7 @@ The envelope and adaptation record retain:
 - canon version and digest;
 - envelope provenance digest.
 
-Adaptation-record wire `2.0.0` validates all of those embedded envelope identities against the current v4 parser epoch. It rejects outer wire `1.0.0`, envelope schema `1.2.0`, non-current canon identity, provenance tampering, unknown fields, and malformed sequence fields rather than treating any of them as implicit migration.
+Adaptation-record wire `2.0.0` validates all of those embedded envelope identities against the current v5 parser epoch. It rejects outer wire `1.0.0`, envelope schema `1.2.0`, non-current canon identity, provenance tampering, unknown fields, and malformed sequence fields rather than treating any of them as implicit migration.
 
 None of these fields are silently placed into UCNS payloads or assigned UCNS mathematical meaning. The adapter does not infer semantic meaning from a payload, tag, cell, path, carrier, symmetry, or object shape.
 
