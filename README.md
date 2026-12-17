@@ -222,6 +222,7 @@ audit reconciles the graph without importing code.
 - `THEOREMS.md` — internal derivations.
 - `THEORIES.md` — organized derivation families.
 - `DOMAIN_RESTRAINT.md` — prevents domain capture.
+- [CONDUCT.md](CONDUCT.md) — Axioms of Conduct v0.3.0: a conduct code, separate from and not part of the Meta Energy Theory root.
 - `GLOSSARY.md` — current term definitions.
 - `docs/claims-ledger.md` — public claim classification.
 - `docs/semantic-module-catalog.md` — catalog contract and limits.
