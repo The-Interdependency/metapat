@@ -1,0 +1,55 @@
+{
+  "scope": "Documentation source, raster layout and saved-asset verification only; no semantic or empirical validity claimed.",
+  "source_commit": "548420b2e9f0b3df4dacd99b65390b1c6910f7c0",
+  "source_file_sha256": {
+    "AXIOMS.md": "35ad12f48b5881c666df423eb75acc47b1799c6682c3b2996d0ab54b0d2b44de",
+    "DOMAIN_RESTRAINT.md": "0d0378c0f3a1f368d4473d03bed7c82bdf4b6cff771a8235d822b233bf364e66",
+    "POSTULATES.md": "0819a68d4d58a25ca68032033eb5574bba8abe8f93ea36537167945425bf4c51",
+    "THEOREMS.md": "44c9acc3c14f95765613154ccbb90ddcee1dc1a8875a2eee1c303f1b360f85c4",
+    "THEORIES.md": "23bfb2c3ee327124cd38cfc5f7bd952ff4462099c54b4ddcacbc4030e3a660f2"
+  },
+  "pillow": "13.0.0",
+  "size": [
+    720,
+    900
+  ],
+  "frames": 6,
+  "duration_ms": [
+    8000,
+    9000,
+    9000,
+    10000,
+    10000,
+    8000
+  ],
+  "total_duration_ms": 54000,
+  "loop_extension": false,
+  "minimum_font_pixels": 24,
+  "text_contrast_minimum_ratios": {
+    "#172A2A": 12.05,
+    "#485D5A": 5.65,
+    "#216653": 5.46,
+    "#864329": 5.93
+  },
+  "gif_bytes": 173585,
+  "checks": [
+    "source quotes present",
+    "text within bounds and without overlap",
+    "saved GIF frames equal quantized rendered frames",
+    "all saved PNG panels match",
+    "poster matches first panel",
+    "static storyboard matches all panels",
+    "transcript matches storyboard",
+    "contrast >= 4.5",
+    "finite arithmetic illustration",
+    "GIF under 2 MB"
+  ],
+  "text_boxes_checked_per_panel": [
+    14,
+    14,
+    14,
+    15,
+    12,
+    13
+  ]
+}
