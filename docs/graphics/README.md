@@ -1,11 +1,28 @@
-# Claims ledger graphics
+# Illustrated guides
+
+These reading aids remain subordinate to their named sources. An illustration
+is not additional doctrine, a measurement, a proof, or domain validation.
+
+## Framework overview
+
+[Open the 54-second GIF](framework-overview/overview.gif) ·
+[Static storyboard](framework-overview/README.md#static-storyboard) ·
+[Text transcript and sources](framework-overview/transcript.md)
+
+The overview introduces composition, observation, retained history, and domain
+restraint without centering software. The main README uses a static poster;
+opening the GIF starts a single playback. Its optional Pillow renderer, pinned
+source, and asset checks are documented in the
+[overview guide](framework-overview/README.md).
+
+## Claims ledger graphics
 
 These editable SVGs are reading aids for the [claims ledger](../claims-ledger.md),
 not additional doctrine, evidence, or generated catalog relations. The ledger
 statements and their boundaries remain authoritative. No canon text changes are
 needed to update the illustrations.
 
-## Usage guidance
+### Usage guidance
 
 Read a graphic with the adjacent ledger table. Open the SVG directly to enlarge
 it. Keep the Markdown alt text and adjacent text available when reusing a graphic;
@@ -24,7 +41,7 @@ From a document in `docs/`, embed an asset with a relative path:
 |---|---|
 | `claims-status-map.svg` | Ledger **Status vocabulary**, **Current canon**, **Application and empirical status**, and **Superseded doctrine**. Cards are categories, not a confidence scale or promotion path. |
 | `claims-adversary-standing.svg` | Ledger **Independent adversary standing**, the [preregistration](../adversaries/double-entry-prereg.md), and the [result](../adversaries/double-entry-result.md). Preserve bounded survival, unresolved tests, and the distinction between universal naming and the weaker withdrawn proposition. |
-| `claims-evidence-boundaries.svg` | Ledger **Implemented architecture contracts**, [semantic catalog](../semantic-module-catalog.md), [application modules](../application-modules.md), and [compliance authority boundaries](../../COMPLIANCE.md). The only arrows show source/identity dependencies, not the 43 catalog derivation edges, execution order, or proof transfer. |
+| `claims-evidence-boundaries.svg` | Ledger **Implemented architecture contracts**, [semantic catalog](../semantic-module-catalog.md), [application modules](../application-modules.md), and [compliance authority boundaries](../../COMPLIANCE.md). The only arrows show source/identity dependencies, not the 50 catalog derivation edges, execution order, or proof transfer. |
 
 ## Domain status transfer card
 
@@ -36,8 +53,9 @@ directory. It changes no canon or runtime transfer flags.
 
 ## Maintenance and verification
 
-Edit the SVG source directly with a text or vector editor. No generator or new
-package dependency is required. When an owning statement changes, update its
+For the three claims-ledger SVGs, edit the SVG source directly with a text or
+vector editor. No generator or new package dependency is required. The GIF
+overview and domain-status-transfer card have their own rendering guides above. When an owning statement changes, update its
 illustration and Markdown description together. Do not infer extra relations,
 convert an unresolved outcome to a pass/failure, or use a contract pass to promote
 a domain claim. The graphics do not tally statuses or assign confidence scores.
@@ -67,7 +85,7 @@ not a visual or semantic correctness test. Run the repository checks in
 after documentation edits. A graphic-only change does not authorize a canon,
 fixture, dependency, or generated-metadata rotation.
 
-## hmmm
+### hmmm
 
 These hand-maintained summaries can drift when their owning sources change.
 There is no automatic semantic-equivalence claim; review the source mapping above
