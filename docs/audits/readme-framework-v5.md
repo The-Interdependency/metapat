@@ -7,7 +7,7 @@
 - Doctrine: `metapat-canon-v5`; the seven canon-bearing Markdown files remain unchanged.
 - Workflow source: `The-Interdependency/skill-lib` at `8716e498b4db526f3ce8dc1e15f63ed6c185ff5d`. It supplies audit and editorial procedures, not METAPAT doctrine.
 - Authorized work: audit the current framework and reader-facing claims; replace the software-centered README; create a short illustrated GIF overview with accessible static and text alternatives.
-- Not authorized or performed: canon rotation, catalog redesign, restoration of the removed test suite, changes to domain applications, publication, or promotion of hypotheses into validated results.
+- Original local-audit scope excluded canon rotation, catalog redesign, restoration of the removed test suite, changes to domain applications, publication, and promotion of hypotheses into validated results. Later publication is a separate reviewed step.
 
 This is an editorial and claim-boundary audit with focused local source-integrity
 checks. It is not a complete independent proof audit or empirical validation of
@@ -83,9 +83,10 @@ proof verifier; the recurrence classifier's transfer flags remain false.
 **Unresolved provenance question; not a demonstrated failure of the theory.**
 `THEORIES.md:13` derives Theory 0 from "root restraint". The corresponding
 `CATALOG_DERIVATIONS` entry in `src/metapat/catalog_theory_data.py:68` uses
-`metapat.root_spine`. That envelope's source statements in
-`src/metapat/envelope.py:326–351` are the five root-spine statements, with separate
-constraints; they are not the complete, separately stated root-restraint text.
+`metapat.root_spine`. Its envelope constructor in
+`src/metapat/envelope.py:326–351` uses the five `ROOT_SPINE` statements defined in
+`src/metapat/canon.py:113–119`, with separate constraints. These are not the
+complete, separately stated root-restraint text.
 
 The declared source/fixture checks pass, but do not establish that this endpoint
 fully represents the intended semantic ancestry. The new README keeps root
@@ -98,7 +99,7 @@ claim status, or canon byte was changed to resolve this question by fiat.
 - Theory 9's dependence on Theorems 2–3 is available through Theorem 4; omission from its immediate dependency list alone does not establish a broken derivation.
 - The domain-status-transfer card already declares its proposal status; the rewrite preserves rather than promotes it.
 - Identical scalar endpoints need not identify a unique action. That declared limitation is retained, not treated as a failed promise of full mechanism reconstruction.
-- No hyperspace-construct proposal from the surrounding conversation was imported into METAPAT canon.
+- No new doctrine was imported; all canonical files remained byte-unchanged.
 
 ## Baseline verification actually run
 
@@ -147,10 +148,24 @@ a comparison condition not drawn in panel 4; that description was corrected at
 its storyboard source. The panel remains explicitly illustrative, not a
 psychological experiment.
 
+Pre-merge review also identified that Python optimization could disable the
+renderer’s original `assert` checks. The original committed renderer was tested
+in an isolated copy: four altered-artifact cases were wrongly accepted under
+`python -O`. Explicit guards now replace those assertions. The five optional
+renderer regression tests pass, with each valid or invalid case checked in both
+normal and optimized modes. The checks cover changed PNG pixels, an unexpected
+GIF loop, transcript mismatch, and a stale validation record; they do not
+restore the removed runtime suite or validate doctrine.
+
+The optional Pillow pin has a known `ImageMath` advisory. Its scoped exposure
+assessment and remaining dependency-maintenance obligation are documented in
+[the graphics guide](../graphics/framework-overview/README.md#dependency-advisory);
+the advisory is not claimed fixed or dismissed.
+
 Local Markdown/image paths and heading anchors were checked. `git diff --check`
 passed. Canon bytes, source modules, fixtures, package configuration, `llms.txt`,
-and generated metadata have no changes. The remote default-branch head was
-rechecked and remains the audited SHA.
+and generated metadata have no changes. At local verification, the remote
+default-branch head still matched the audited SHA.
 
 The checks listed as unrun above describe the local audit stage. Publication,
 current-head CI, review, and merge status belong to the associated pull request,

@@ -234,39 +234,51 @@ def palette_images(images: list[Image.Image]) -> list[Image.Image]:
     return [im.quantize(colors=64, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE) for im in images]
 
 
+def require(condition: bool, message: str) -> None:
+    """Reject invalid artifacts even when Python runs with optimization enabled."""
+    if not condition:
+        raise ValueError(message)
+
+
 def verify(out: Path, story: dict, images: list[Image.Image], palettes: list[Image.Image]) -> dict:
     """Inspect actual saved frames and alternatives; do not infer a render pass."""
     expected_durations = [frame["duration_ms"] for frame in story["frames"]]
     with Image.open(out / "overview.gif") as gif:
-        assert gif.size == (W, H), gif.size
-        assert gif.n_frames == len(images), gif.n_frames
-        assert "loop" not in gif.info, "GIF unexpectedly repeats automatically"
+        require(gif.size == (W, H), f"Unexpected GIF size: {gif.size}")
+        require(gif.n_frames == len(images), f"Unexpected GIF frame count: {gif.n_frames}")
+        require("loop" not in gif.info, "GIF unexpectedly repeats automatically")
         durations = []
         for index, expected in enumerate(palettes):
             gif.seek(index)
             durations.append(gif.info.get("duration"))
-            assert ImageChops.difference(gif.convert("RGB"), expected.convert("RGB")).getbbox() is None, index
-        assert durations == expected_durations, durations
+            require(ImageChops.difference(gif.convert("RGB"), expected.convert("RGB")).getbbox() is None,
+                    f"GIF frame {index} does not match the rendered panel")
+        require(durations == expected_durations, f"Unexpected GIF durations: {durations}")
     for index, expected in enumerate(images):
         with Image.open(out / f"panel-{index+1:02}.png") as actual:
-            assert actual.size == expected.size
-            assert ImageChops.difference(actual.convert("RGB"), expected).getbbox() is None, index
+            require(actual.size == expected.size, f"Unexpected PNG size for panel {index}")
+            require(ImageChops.difference(actual.convert("RGB"), expected).getbbox() is None,
+                    f"PNG panel {index} does not match its render")
     with Image.open(out / "poster.png") as poster:
-        assert poster.size == (W, H)
-        assert ImageChops.difference(poster.convert("RGB"), images[0]).getbbox() is None
+        require(poster.size == (W, H), f"Unexpected poster size: {poster.size}")
+        require(ImageChops.difference(poster.convert("RGB"), images[0]).getbbox() is None,
+                "Poster does not match the first panel")
     sheet = Image.new("RGB", (W*2, H*3), BG)
     for index, image in enumerate(images):
         sheet.paste(image, ((index % 2)*W, (index // 2)*H))
     with Image.open(out / "storyboard.png") as actual_sheet:
-        assert actual_sheet.size == sheet.size
-        assert ImageChops.difference(actual_sheet.convert("RGB"), sheet).getbbox() is None
-    assert (out / "transcript.md").read_text(encoding="utf-8") == transcript(story)
-    assert (out / "overview.gif").stat().st_size < 2_000_000, "GIF exceeds the documentation size budget"
+        require(actual_sheet.size == sheet.size, f"Unexpected storyboard size: {actual_sheet.size}")
+        require(ImageChops.difference(actual_sheet.convert("RGB"), sheet).getbbox() is None,
+                "Static storyboard does not match the rendered panels")
+    require((out / "transcript.md").read_text(encoding="utf-8") == transcript(story),
+            "Transcript does not match the storyboard")
+    require((out / "overview.gif").stat().st_size < 2_000_000,
+            "GIF exceeds the documentation size budget")
     ratios = {color: round(min(contrast(color, background) for background in (BG, PANEL, SOFT)), 2)
               for color in (INK, MUTED, ACCENT, WARM)}
-    assert all(ratio >= 4.5 for ratio in ratios.values()), ratios
+    require(all(ratio >= 4.5 for ratio in ratios.values()), f"Insufficient text contrast: {ratios}")
     # This is the finite arithmetic illustration, not a test of METAPAT as a whole.
-    assert 1 + 1 == 1 * 2 == 2
+    require(1 + 1 == 1 * 2 == 2, "Finite arithmetic illustration failed")
     return {
         "scope": "Documentation source, raster layout and saved-asset verification only; no semantic or empirical validity claimed.",
         "source_commit": story["source_commit"],
@@ -308,7 +320,8 @@ def main() -> None:
     report = verify(out, story, images, palettes)
     report["text_boxes_checked_per_panel"] = text_counts
     if args.check:
-        assert json.loads((out / "validation.json").read_text(encoding="utf-8")) == report, "Validation record is stale"
+        require(json.loads((out / "validation.json").read_text(encoding="utf-8")) == report,
+                "Validation record is stale")
     else:
         (out / "validation.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, indent=2))

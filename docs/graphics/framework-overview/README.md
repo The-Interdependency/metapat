@@ -51,8 +51,8 @@ source quotation, and links to both the pinned source and the local canon.
 
 The renderer verifies the presence of those quotations before drawing. This
 checks quotation fidelity, not equivalence of every paraphrase or correctness
-of the framework. The illustrations do not import hyperspace-construct's
-geometry or proposals into METAPAT.
+of the framework. The illustrations summarize the pinned METAPAT sources;
+they do not introduce new canonical geometry or other doctrine.
 
 The source files retain authority over this companion. If they change, review
 the storyboard and its claims before regenerating; do not silently update its
@@ -70,6 +70,7 @@ From the repository root, in an environment with the optional dependency:
 python -m pip install -r docs/graphics/framework-overview/requirements.txt
 python docs/graphics/framework-overview/render.py --out-dir build/framework-overview
 python docs/graphics/framework-overview/render.py --out-dir build/framework-overview --check
+python docs/graphics/framework-overview/check_renderer.py
 ```
 
 To regenerate the committed documentation assets, explicitly choose this
@@ -87,9 +88,33 @@ actual panels as well: these checks are not a substitute for visual or semantic
 review. The source quotes and image dimensions are not empirical measurements
 of METAPAT's validity.
 
+The optional `check_renderer.py` regression check creates temporary outputs and
+checks both normal and optimized (`python -O`) execution. Valid artifacts must
+pass; changed PNG pixels, a looping GIF, a mismatched transcript, and a stale
+validation record must fail. The renderer uses explicit guards so optimization
+does not disable verification. This is documentation-tool coverage, not a
+restoration of the removed runtime test suite.
+
 The authoring dependency is pinned to Pillow 13.0.0. Rasterization can vary with
 font-engine/platform builds; universal byte-identical image reproduction is not
 claimed. A differing rebuild needs inspection rather than a fabricated pass.
+
+### Dependency advisory
+
+Pillow 13.0.0 is affected by
+[GHSA-rr9w-vmjp-9cg9](https://github.com/advisories/GHSA-rr9w-vmjp-9cg9), an
+`ImageMath` integer-arithmetic availability issue. At publication review, the
+advisory reported no released patched version. The new requirements file is an
+additional pin to an affected version; the pre-existing graphics helper's pin
+does not make this dependency unaffected.
+
+This renderer does not import or invoke `ImageMath`, evaluate image-math
+expressions, or accept remote image input. It draws RGB panels and checks its
+local generated outputs. A source-level exposure review found no path to this
+advisory's vulnerable operation in the helper. That scoped finding is not a
+security certification of Pillow and does not close the advisory. Update both
+graphics requirements when a suitable fixed release is available; reassess
+exposure if image inputs or processing operations change.
 
 ## Remaining boundary
 

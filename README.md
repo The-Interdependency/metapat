@@ -64,8 +64,8 @@ array from machine learning, and a vector is not automatically a drawn arrow.
 Geometry is one possible relation, not the definition of relation itself.
 
 The framework stipulates that every thing is a unity of related constituents.
-Under that premise, a thing can participate as a **simplex** where it acts as a
-whole and as a **tensor** through the relations constituting it. These are
+Under that premise, every thing participates as a **simplex** where it acts as a
+whole and is a **tensor** through the relations constituting it. These are
 simultaneous roles, not a ladder of increasingly real objects.
 
 The associated reductions are [internal derivations](THEOREMS.md), especially
